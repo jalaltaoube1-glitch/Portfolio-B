@@ -72,14 +72,17 @@ function displayProducts(Products) {
 
 
 // ── Tasks 3–5 – loadProducts ────────────────────────────────────────────────────
-
 async function loadProducts() {
+    showLoading();
+
     try {
         const Products = await fetchProducts();
 
         displayProducts(Products);
     } catch (error) {
         showError('Unable to load Products. Please check your connection and try again.');
+    } finally {
+        hideLoading();
     }
 }
 
