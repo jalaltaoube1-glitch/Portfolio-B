@@ -1,5 +1,6 @@
 import Header from './components/Header';
 import UserList from './components/UserList';
+import UserStats from './components/UserStats';
 import './App.css';
 
 const USERS = [
@@ -36,8 +37,9 @@ const USERS = [
 function App() {
     return (
         <div className="app">
-            <Header title="User Directory" />
-            <UserList users={USERS} />
+           <Header title="User Directory" />
+<UserStats users={USERS} />
+<UserList users={USERS} />
         </div>
     );
 }
