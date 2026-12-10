@@ -1,6 +1,9 @@
 import UserCard from './UserCard';
 
 function UserList({ users }) {
+    if (users.length === 0) {
+    return <p className="empty-message">No users found.</p>;
+}
     return (
         <div className="user-list">
             {users.map(user => (

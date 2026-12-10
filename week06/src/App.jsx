@@ -35,11 +35,14 @@ const USERS = [
 ];
 
 function App() {
+  const activeUsers = USERS.filter(user => user.isActive === true);
     return (
         <div className="app">
            <Header title="User Directory" />
 <UserStats users={USERS} />
 <UserList users={USERS} />
+<h2>Active Users</h2>
+<UserList users={activeUsers} />
         </div>
     );
 }
